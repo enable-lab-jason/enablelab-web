@@ -107,7 +107,7 @@ groups:
         interests: Biomechanical engineering applications
       - name: Thomas Starkey
         program: Mechanical Engineering
-        photo: -src: images/ProffessionalTS.jpeg
+        photo: images/ProffessionalTS.jpeg
         interests: I am an undergraduate student studying mechanical engineering at the University of Alabama. My research interests are prosthetics, wearable robotics, and mechatronics.
 
 # Add `years:` (e.g. 2023–2026) to each alumnus when known.
