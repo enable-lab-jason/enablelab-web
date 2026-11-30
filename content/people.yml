@@ -31,8 +31,9 @@ pi:
     - B.S., Mechanical Engineering, Wuhan University
   service:
     - Associate Editor, IEEE Transactions on Automation Science and Engineering (2026–)
-    - Secretary Select, ASME DSCD Mechatronics Technical Committee (2024)
-    - Associate Editor, IEEE BioRob 2024
+    - Associate Editor, IEEE Robotics and Automation Letters (2026-)
+    - Conference Chair, ASME DSCD Mechatronics Technical Committee (2026-)
+    - Associate Editor, IEEE BioRob, IEEE ICRA, ACC, MECC and so on
   links:
     email: qiang.zhang@ua.edu
     cv: https://alabama.box.com/s/n8xydjduyz34s6ciingbysml67mmcjz3
@@ -101,6 +102,10 @@ groups:
         photo: ""
         interests: Biomechanics and prosthetics
       - name: Rabi Balouch
+        program: Mechanical Engineering
+        photo: ""
+        interests: Biomechanical engineering applications
+      - name: Thomas Starkey
         program: Mechanical Engineering
         photo: ""
         interests: Biomechanical engineering applications
